@@ -1353,7 +1353,8 @@
     .scene-card[data-idx="1"] { background: var(--card-surface-2); }
     .scene-card[data-idx="2"] { background: var(--card-surface-1); }
     .scene-card[data-idx="3"] { background: var(--card-surface-2); }
-    .scene-card[data-idx="4"] { background: var(--card-surface-3); }
+    .scene-card[data-idx="4"] { background: var(--card-surface-1); }
+    .scene-card[data-idx="5"] { background: var(--card-surface-3); }
 
     /* Diagonal foil sweep */
     .scene-card::before {
@@ -2387,7 +2388,7 @@
           <article class="scene-card pos-center" data-idx="0" data-cursor="DRAG">
             <div class="scene-body">
               <div>
-                <div class="scene-eyebrow font-mono">SCENE 01 / 04 • MESSENGER</div>
+                <div class="scene-eyebrow font-mono">SCENE 01 / 05 • MESSENGER</div>
                 <h3 class="scene-title font-display">PinQer: Secure Messenger</h3>
                 <p class="scene-desc">Real-time social &amp; messaging app (Web + Android APK v4.3) with encrypted DMs, background phone alerts, 500 MB video/photo streaming, scroll-aware playback &amp; multi-account switching.</p>
               </div>
@@ -2436,7 +2437,7 @@
           <article class="scene-card pos-right" data-idx="1" data-cursor="DRAG">
             <div class="scene-body">
               <div>
-                <div class="scene-eyebrow font-mono">SCENE 02 / 04 • VRMS</div>
+                <div class="scene-eyebrow font-mono">SCENE 02 / 05 • VRMS</div>
                 <h3 class="scene-title font-display">Vehicle Rent Management System</h3>
                 <p class="scene-desc">End-to-end vehicle rental platform with user accounts, rate calculation &amp; booking tracking.</p>
               </div>
@@ -2483,7 +2484,7 @@
           <article class="scene-card pos-back" data-idx="2" data-cursor="DRAG">
             <div class="scene-body">
               <div>
-                <div class="scene-eyebrow font-mono">SCENE 03 / 04 • TRANSIT</div>
+                <div class="scene-eyebrow font-mono">SCENE 03 / 05 • TRANSIT</div>
                 <h3 class="scene-title font-display">Bus Management System</h3>
                 <p class="scene-desc">Full-stack transit app for schedules, routes, passenger records &amp; MySQL APIs deployed on Vercel.</p>
               </div>
@@ -2540,7 +2541,7 @@
           <article class="scene-card pos-back" data-idx="3" data-cursor="DRAG">
             <div class="scene-body">
               <div>
-                <div class="scene-eyebrow font-mono">SCENE 04 / 04 • ARCHIVE</div>
+                <div class="scene-eyebrow font-mono">SCENE 04 / 05 • ARCHIVE</div>
                 <h3 class="scene-title font-display">ClassicPedia: 60s &amp; 70s Vault</h3>
                 <p class="scene-desc">Multi-page classic car encyclopedia with 20 real photos, theme toggle &amp; spec duels.</p>
               </div>
@@ -2582,10 +2583,53 @@
           </article>
 
           <!-- Scene 5 -->
-          <article class="scene-card pos-left" data-idx="4" data-cursor="DRAG">
+          <article class="scene-card pos-back" data-idx="4" data-cursor="DRAG">
             <div class="scene-body">
               <div>
-                <div class="scene-eyebrow font-mono">SCENE 05 • OPEN</div>
+                <div class="scene-eyebrow font-mono">SCENE 05 / 05 • HABIT TRACKER</div>
+                <h3 class="scene-title font-display">GardenHabit: Habit Sanctuary</h3>
+                <p class="scene-desc">Gamified habit &amp; hobby tracker where daily missions fill a 100L water tank to grow custom virtual plants with Neon Postgres auth.</p>
+              </div>
+              <div class="scene-foot font-mono">
+                <span class="scene-stack">Next.js • Postgres • Vercel</span>
+                <a href="https://gardenhabit-plant.vercel.app/" target="_blank" rel="noopener noreferrer" class="scene-cta" data-cursor="OPEN">Open ↗</a>
+              </div>
+            </div>
+            <div class="scene-art" aria-hidden="true">
+              <svg viewBox="0 0 280 300" fill="none">
+                <!-- Orbital Halo -->
+                <circle cx="140" cy="148" r="88" stroke="var(--line-strong)" stroke-width="1.2" stroke-dasharray="4 8" class="wheel-spin"/>
+                <circle cx="140" cy="148" r="64" stroke="#a855f7" stroke-opacity="0.35" stroke-width="1.4"/>
+                <!-- Glass Vessel / 100L Tank Ring -->
+                <rect x="86" y="76" width="108" height="142" rx="54" stroke="var(--line-strong)" stroke-width="1.6" fill="none"/>
+                <path d="M92 178 Q116 168 140 178 T188 178 V186 A48 48 0 0 1 92 186 Z" fill="#a855f7" fill-opacity="0.28"/>
+                <path d="M92 178 Q116 168 140 178 T188 178" stroke="#c084fc" stroke-width="2" class="route-dash"/>
+                <!-- Botanical Stem & Leaves -->
+                <path d="M140 198 V126" stroke="#6ee7b7" stroke-width="2.6" stroke-linecap="round"/>
+                <path d="M140 162 C116 160 108 144 114 131 C128 134 138 146 140 162 Z" stroke="#6ee7b7" stroke-width="1.8" fill="#34d399" fill-opacity="0.24"/>
+                <path d="M140 148 C164 146 172 130 166 117 C152 120 142 132 140 148 Z" stroke="#f0abfc" stroke-width="1.8" fill="#c084fc" fill-opacity="0.28"/>
+                <circle cx="140" cy="118" r="7" fill="#f0abfc" class="route-pulse"/>
+                <circle cx="140" cy="118" r="14" stroke="#f0abfc" stroke-opacity="0.45" stroke-width="1.2" class="sonar-ring"/>
+                <!-- Water Droplet Nodes -->
+                <circle cx="72" cy="110" r="4" fill="#38bdf8" class="route-pulse"/>
+                <circle cx="208" cy="126" r="3.5" fill="var(--gold)" class="route-pulse"/>
+                <circle cx="198" cy="198" r="4" fill="#a855f7" class="route-pulse"/>
+                <!-- Mono Meter Strip -->
+                <line x1="60" y1="242" x2="220" y2="242" stroke="var(--line-strong)" stroke-width="1.2"/>
+                <line x1="60" y1="242" x2="188" y2="242" stroke="#c084fc" stroke-width="2.2" class="route-dash"/>
+                <text x="60" y="264" fill="var(--muted)" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="2">TANK</text>
+                <text x="182" y="264" fill="var(--gold)" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="2">100L</text>
+                <path d="M18 32V18H32M248 18H262V32M18 268V282H32M248 282H262V268" stroke="var(--line-strong)" stroke-width="1.2"/>
+              </svg>
+              <span class="scene-num-ghost font-display">05</span>
+            </div>
+          </article>
+
+          <!-- Scene 6 -->
+          <article class="scene-card pos-left" data-idx="5" data-cursor="DRAG">
+            <div class="scene-body">
+              <div>
+                <div class="scene-eyebrow font-mono">SCENE 06 • OPEN</div>
                 <h3 class="scene-title font-display">Your project is the next scene.</h3>
                 <p class="scene-desc">Available for freelance web apps, college projects, internships &amp; collaborations.</p>
               </div>
@@ -2608,7 +2652,7 @@
                   <rect x="-2" y="-18" width="4" height="36" rx="2" fill="var(--accent)"/>
                 </g>
               </svg>
-              <span class="scene-num-ghost font-display">05</span>
+              <span class="scene-num-ghost font-display">06</span>
             </div>
           </article>
         </div>
@@ -2623,35 +2667,42 @@
       <!-- ALTERNATE INDEX LIST VIEW -->
       <div class="projects-index" id="projects-index">
         <div class="index-row">
-          <span class="index-num font-mono">01 / 04</span>
+          <span class="index-num font-mono">01 / 05</span>
           <h3 class="index-title font-display">PinQer: Secure Messenger</h3>
           <p class="index-desc">Real-time social &amp; messaging app (Web + Android APK v4.3) with encrypted DMs, background phone alerts, 500 MB video/photo streaming, scroll-aware playback &amp; multi-account switching.</p>
           <span class="index-stack font-mono">React • Android • Vercel • FastAPI</span>
           <a href="https://pinqerapp.vercel.app/" target="_blank" rel="noopener noreferrer" class="scene-cta" data-cursor="OPEN">Open ↗</a>
         </div>
         <div class="index-row">
-          <span class="index-num font-mono">02 / 04</span>
+          <span class="index-num font-mono">02 / 05</span>
           <h3 class="index-title font-display">Vehicle Rent Management System</h3>
           <p class="index-desc">End-to-end vehicle rental platform with user accounts, rate calculation &amp; booking tracking.</p>
           <span class="index-stack font-mono">REST API • SQL</span>
           <a href="https://vrmsmain.vercel.app/" target="_blank" rel="noopener noreferrer" class="scene-cta" data-cursor="OPEN">Open ↗</a>
         </div>
         <div class="index-row">
-          <span class="index-num font-mono">03 / 04</span>
+          <span class="index-num font-mono">03 / 05</span>
           <h3 class="index-title font-display">Bus Management System</h3>
           <p class="index-desc">Full-stack transit app for schedules, routes, passenger records &amp; MySQL APIs deployed on Vercel.</p>
           <span class="index-stack font-mono">Node • MySQL</span>
           <a href="https://bus-management-system-drab.vercel.app/" target="_blank" rel="noopener noreferrer" class="scene-cta" data-cursor="OPEN">Open ↗</a>
         </div>
         <div class="index-row">
-          <span class="index-num font-mono">04 / 04</span>
+          <span class="index-num font-mono">04 / 05</span>
           <h3 class="index-title font-display">ClassicPedia: 60s &amp; 70s Vault</h3>
           <p class="index-desc">Multi-page classic car encyclopedia with 20 real photos, theme toggle &amp; spec duels.</p>
           <span class="index-stack font-mono">HTML • CSS • JS</span>
           <a href="https://old-car-wiki.vercel.app/" target="_blank" rel="noopener noreferrer" class="scene-cta" data-cursor="OPEN">Open ↗</a>
         </div>
         <div class="index-row">
-          <span class="index-num font-mono">05 • OPEN</span>
+          <span class="index-num font-mono">05 / 05</span>
+          <h3 class="index-title font-display">GardenHabit: Habit Sanctuary</h3>
+          <p class="index-desc">Gamified habit &amp; hobby tracker where daily missions fill a 100L water tank to grow custom virtual plants with Neon Postgres auth.</p>
+          <span class="index-stack font-mono">Next.js • Postgres • Vercel</span>
+          <a href="https://gardenhabit-plant.vercel.app/" target="_blank" rel="noopener noreferrer" class="scene-cta" data-cursor="OPEN">Open ↗</a>
+        </div>
+        <div class="index-row">
+          <span class="index-num font-mono">06 • OPEN</span>
           <h3 class="index-title font-display">Your project is the next scene.</h3>
           <p class="index-desc">Available for freelance web apps, college projects, internships &amp; collaborations.</p>
           <span class="index-stack font-mono">Tamil Nadu, India</span>
